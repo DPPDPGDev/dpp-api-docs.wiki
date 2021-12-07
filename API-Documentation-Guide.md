@@ -1,4 +1,4 @@
- # API Documentation Guide
+ # Guide
  1. Make a branch off of the **Development Branch**(Development Branch will always be up to date with *master*).
  2. Goto the [DebtPayPro API](https://debtpaypro.stoplight.io/docs/dpp-api/ZG9jOjQ2NDA2-introduction) Documentation on Stoplight. 
  3. Access the web version of *Stoplight Studio* by selecting the **Edit Button**.
