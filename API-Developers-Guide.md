@@ -1,4 +1,4 @@
- ## Documentation Process
+ ## | Documentation Process
  1. Make a branch off of the **Development Branch**(Development Branch will always be up to date with *master*).
  2. Goto the [DebtPayPro API](https://debtpaypro.stoplight.io/docs/dpp-api/ZG9jOjQ2NDA2-introduction) Documentation on Stoplight. 
  3. Access the web version of *Stoplight Studio* by selecting the **Edit Button**.
@@ -11,8 +11,8 @@
  7. To assist in the documentation of the API Path, refer to the section below: ***API Request Path Templates***. When finished with created the API Path, continue to Step 8.  
  8. The second component to document is the API Request Models. In *Stoplight Studio*, right-click the **Models** directory and create a new *Request Model*, then create a new *Response Model*. For the *Request Model*, refer to any of the existing Models that include the word *Request* in their name. For the *Response Model*, refer to any of the existing Models that include the word *Response* in their name.
  9. The third component to document is the API Request Example. You will create multiple Examples for each new Request.
- ## API Request Path Templates
- #### POST REQUEST TEMPLATE
+ ## | API Request Path Templates
+ #### POST Request Template
   ```yaml
   /demos:
     post:
@@ -71,7 +71,7 @@
                       code: 400
                       message: Bad Request - The system encountered an error
  ```
- #### GET REQUEST TEMPLATE
+ #### GET Request Template
  ```yaml
    '/demos/{id}':
     get:
@@ -118,7 +118,7 @@
                       code: 400
                       message: Bad Request - The system encountered an error.
   ```
-  #### PUT REQUEST TEMPLATE
+  #### PUT Request Template
   ```yaml
       put:
       tags:
@@ -169,7 +169,7 @@
                       code: 400
                       message: Bad Request - The system encountered an error.
   ```
-  #### DELETE REQUEST TEMPLATE
+  #### DELETE Request Template
   ```yaml
       delete:
       tags:
